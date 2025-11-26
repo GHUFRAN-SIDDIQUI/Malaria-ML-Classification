@@ -1,0 +1,9 @@
+matplotlib
+numpy
+tensorflow
+tensorflow-gpu
+pandas
+openpyxl
+torch
+opencv-python
+black
